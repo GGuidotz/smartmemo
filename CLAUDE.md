@@ -40,3 +40,6 @@ Piano: progetto AppDevelop, `app-note/piano-smartmemo.md`.
   (SITO, BANDO, LANCIO, #ALFA, Marta, Nexa, Studio Rossi, Luca). La sua configurazione la carica lui sul Mac con
   "Configura dalle tue note" (`SetupWizard.swift`, `SetupAnalyzer.swift`), o da un file esportato che resta suo.
 - Riservato: nessun servizio esterno, nessuna AI fuori dal Mac (le note sono di lavoro, con dati di clienti).
+- Claude Code (`.claude/`, spiegato in `.claude/README.md`, uguale in tutte le app): guardia privacy prima di ogni
+  modifica e commit, controlli Swift dopo ogni modifica e a fine lavoro, subagent `revisore-swift` da usare prima di
+  consegnare, `/prepara-rilascio`, documentazione Apple via MCP (`sosumi`). Se un hook blocca, correggi; non aggirarlo.
